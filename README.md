@@ -5,6 +5,16 @@ PDF documents and ask natural-language questions. Answers are grounded in the
 uploaded content (not the LLM's general knowledge), with source citations and
 a quantitative evaluation pipeline using **RAGAS**.
 
+## 📸 Screenshots
+
+### Chatbot Interface
+
+![RAG Chatbot](Screenshots/Chatbot.jpeg)
+
+### Application Screenshot
+
+![Application](Screenshots/screenshot1.png)
+
 ## Architecture
 
 ```
