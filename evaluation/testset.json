@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What is the main topic of the uploaded document?",
+    "ground_truth": "Replace this with the correct answer based on your actual document."
+  },
+  {
+    "question": "Summarize the key points discussed in section 1.",
+    "ground_truth": "Replace this with the correct answer based on your actual document."
+  },
+  {
+    "question": "What conclusions or recommendations does the document provide?",
+    "ground_truth": "Replace this with the correct answer based on your actual document."
+  }
+]

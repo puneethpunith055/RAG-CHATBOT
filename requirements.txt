@@ -1,0 +1,10 @@
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-openai==0.1.23
+faiss-cpu==1.8.0.post1
+sentence-transformers==3.0.1
+streamlit==1.38.0
+pypdf==4.3.1
+ragas==0.1.16
+datasets==2.21.0
+python-dotenv==1.0.1
